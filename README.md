@@ -1,6 +1,18 @@
 # 6bl1nd9_ppshop
 
+![PP Shop](docs/cover.jpg)
+
 An in-game shop where players spend premium points (PP) on vehicles, weapons, money and items. It has a cart, purchase history and a built-in product manager for admins.
+
+## Screenshots
+
+**The shop**
+
+![The shop with vehicles, weapons, money and items](docs/shop.jpg)
+
+**The product manager for admins**
+
+![Editing a product in the product manager](docs/product-manager.jpg)
 
 ## Requirements
 
