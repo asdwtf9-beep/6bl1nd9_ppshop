@@ -1,3 +1,5 @@
+if not NameIsValid then return end
+
 -- Framework and inventory. Everything that differs between servers is in this file.
 Bridge = { ready = false }
 

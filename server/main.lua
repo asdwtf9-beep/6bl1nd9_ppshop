@@ -1,3 +1,5 @@
+if not NameIsValid then return end
+
 local EVENT = '6bl1nd9_ppshop:'
 local KINDS = { vehicle = true, weapon = true, money = true, item = true }
 local MAX_POINTS = math.min(Config.MaxPoints, 2000000000)

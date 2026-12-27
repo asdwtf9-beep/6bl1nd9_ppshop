@@ -10,7 +10,7 @@ An in-game shop where players spend premium points (PP) on vehicles, weapons, mo
 
 ## Installation
 
-1. Copy the `6bl1nd9_ppshop` folder into your `resources` folder.
+1. Copy the `6bl1nd9_ppshop` folder into your `resources` folder. **Do not rename it**, the script does not start under another name. If you downloaded it from GitHub as a ZIP, remove `-main` from the end of the folder name.
 2. Add it to `server.cfg`, after oxmysql, the framework and the inventory:
 
    ```cfg
@@ -98,6 +98,8 @@ exports['6bl1nd9_ppshop']:Close()
 
 ## Database
 
+The shop stores its data in the MySQL/MariaDB database of your server, through oxmysql. It creates its own tables on the first start:
+
 | Table | Contents |
 | --- | --- |
 | `ppshop_points` | Balances |
@@ -105,12 +107,15 @@ exports['6bl1nd9_ppshop']:Close()
 | `ppshop_products` | Products |
 | `ppshop_orders` | Purchases |
 
+Bought vehicles are saved in the existing vehicle table of the framework: `owned_vehicles` (ESX) or `player_vehicles` (QBCore, Qbox).
+
 If something cannot be delivered, for example because the player has no room for it, its price is refunded automatically. If the server stops in the middle of a purchase, the order stays `pending` and the console warns about it on the next start. Check these orders by hand.
 
 ## Troubleshooting
 
 | Problem | Solution |
 | --- | --- |
+| `This resource was renamed to ...` | Rename the folder back to `6bl1nd9_ppshop`. |
 | `No running ESX, QBCore or Qbox framework was found.` | Start the framework before the shop, or set `Config.Framework`. |
 | "Load your character first." | The player has not chosen a character yet. |
 | "unknown item" or "unknown weapon" | The code does not exist in your inventory. Correct it in the product manager. |
@@ -121,8 +126,10 @@ If something cannot be delivered, for example because the player has no room for
 
 The shop has no real-money payment. Read the current [Cfx.re terms](https://fivem.net/terms) before offering points for real money.
 
-## Credits
+## License
 
-- Font: Bricolage Grotesque, SIL Open Font License 1.1 (`html/fonts/OFL.txt`)
-- Weapon and item images: [ox_inventory](https://github.com/overextended/ox_inventory)
-- Vehicle images: [Cfx.re documentation](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/)
+The code is released under the [MIT License](LICENSE). These bundled files are not covered by it:
+
+- Font: Bricolage Grotesque, [SIL Open Font License 1.1](licenses/bricolage-OFL-1.1.txt)
+- Weapon and item images (PNG files in `html/img`): from [ox_inventory](https://github.com/overextended/ox_inventory), [GPL-3.0](licenses/ox_inventory-GPL-3.0.txt)
+- Vehicle images (WebP files in `html/img`): from the [Cfx.re documentation](https://docs.fivem.net/docs/game-references/vehicle-references/vehicle-models/), they belong to their owners

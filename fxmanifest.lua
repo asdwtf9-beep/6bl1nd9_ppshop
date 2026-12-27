@@ -5,7 +5,7 @@ lua54 'yes'
 name '6bl1nd9_ppshop'
 author '6bl1nd9'
 description 'PP Shop: vehicles, weapons, money and items for premium points (ESX, QBCore, Qbox)'
-version '1.5.1'
+version '1.5.2'
 
 ui_page 'html/index.html'
 
@@ -18,6 +18,7 @@ files {
 }
 
 shared_scripts {
+    'guard.lua',
     'config.lua',
     'locales/*.lua',
     'locale.lua',

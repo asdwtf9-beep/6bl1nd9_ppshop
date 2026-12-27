@@ -1,3 +1,5 @@
+if not NameIsValid then return end
+
 local EVENT = '6bl1nd9_ppshop:'
 local isOpen, opening = false, false
 local waiting, nextId = {}, 0
