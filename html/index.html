@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>PP Shop</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="backdrop" hidden></div>
+<div id="app" hidden>
+  <aside class="sidebar">
+    <div class="brand">
+      <div id="server" class="server">
+        <img id="logo" alt="" draggable="false">
+        <div><b id="server-name"></b><span id="server-sub"></span></div>
+      </div>
+      <h1 id="shop-title"></h1>
+    </div>
+    <section class="cart" aria-live="polite">
+      <div id="receipt" class="receipt">
+        <div class="paper">
+          <div class="receipt-head"><h2 id="cart-title"></h2><button id="clear"></button></div>
+          <div id="cart-list"></div>
+        </div>
+        <div id="stamp" class="stamp" hidden></div>
+      </div>
+      <div id="empty" class="empty">
+        <svg viewBox="0 0 120 100"><path d="M14 40h92l-10 46a6 6 0 0 1-6 5H30a6 6 0 0 1-6-5z"/><path d="m34 40 18-30M86 40 68 10M42 54v24M60 54v24M78 54v24"/></svg>
+        <p id="empty-text"></p>
+      </div>
+    </section>
+    <div class="checkout">
+      <div id="cart-total" class="summary">
+        <div class="total"><span id="total-label"></span><strong id="total"></strong></div>
+        <div class="bar"><i id="bar"></i></div>
+        <span id="remaining"></span>
+      </div>
+      <button id="buy" class="button large"></button>
+    </div>
+  </aside>
+  <main>
+    <header class="topbar">
+      <nav id="tabs"></nav>
+      <label id="search-box" class="search"><svg viewBox="0 0 20 20"><circle cx="8.5" cy="8.5" r="6"/><path d="m13 13 5 5"/></svg><input id="search" type="search" maxlength="40" autocomplete="off" spellcheck="false"></label>
+      <div class="balance"><i id="coin"></i><b id="balance"></b></div>
+      <button id="close" class="close"><svg viewBox="0 0 22 22"><path d="M3 3 19 19M19 3 3 19"/></svg></button>
+    </header>
+    <div id="view"></div>
+  </main>
+  <div id="dialog" class="dialog" hidden></div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
